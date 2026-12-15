@@ -1,3 +1,4 @@
 # syncthing/discosrv:2.0
 # syncthing/relaysrv:2.0
-vaultwarden/server:1.35.4
+#vaultwarden/server:1.35.4
+lscr.io/linuxserver/grocy
